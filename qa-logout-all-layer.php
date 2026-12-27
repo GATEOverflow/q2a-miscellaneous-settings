@@ -79,6 +79,14 @@ class qa_html_theme_layer extends qa_html_theme_base
             html[data-theme="dark"] #qa-logout-others-btn:hover {
                 background: #3d9aff !important;
             }
+            .qa-part-form-logout-all::after {
+                content: "";
+                display: block;
+                clear: both;
+                height: 18px;
+                margin: 24px 0;
+                background: repeating-linear-gradient(135deg, #dcdce8 0, #dcdce8 8px, transparent 8px, transparent 16px);
+            }
             </style>';
         }
         parent::head_css();
