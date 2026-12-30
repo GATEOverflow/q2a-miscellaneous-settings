@@ -43,6 +43,9 @@ qa_register_plugin_layer('qa-username-grant-layer.php', 'Username Grant Layer');
 // Register event for catching the username change event
 qa_register_plugin_module('event', 'qa-username-change-event.php', 'qa_username_change_event', 'Username Change Event');
 
+// Register the admin username change history page
+qa_register_plugin_module('page', 'qa-username-change-history.php', 'qa_username_change_history', 'Username Change History');
+
 // Register filer module to show the errors on the account page.
 qa_register_plugin_module('filter','qa-username-filter.php','qa_username_filter','Username Change Filter');
 

@@ -186,6 +186,10 @@ class qa_misc_admin {
 					'note' => qa_lang_html('qa_misc_lang/opt_username_change_description'),
 				),
 				array(
+					'type' => 'custom',
+					'html' => '<a href="' . qa_path_html('username-change-history') . '">View username change history →</a>',
+				),
+				array(
 					'type' => 'blank',
 				),
 				
